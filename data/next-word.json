@@ -1,0 +1,88 @@
+{
+ "prompt": "The oldest question, asked of the newest",
+ "model": "Bilge-9B, 4-bit (Q4_K_M), run locally with Ollama",
+ "date": "2026-12-28",
+ "note": "Top 20 next-token candidates in percent. 'mind' is not among them.",
+ "candidates": [
+  {
+   "token": "generation",
+   "percent": 17.59
+  },
+  {
+   "token": "of",
+   "percent": 3.61
+  },
+  {
+   "token": ",",
+   "percent": 3.55
+  },
+  {
+   "token": "species",
+   "percent": 2.73
+  },
+  {
+   "token": "technology",
+   "percent": 1.7
+  },
+  {
+   "token": "science",
+   "percent": 1.08
+  },
+  {
+   "token": "members",
+   "percent": 0.79
+  },
+  {
+   "token": "member",
+   "percent": 0.79
+  },
+  {
+   "token": "phenomenon",
+   "percent": 0.77
+  },
+  {
+   "token": ":",
+   "percent": 0.77
+  },
+  {
+   "token": "question",
+   "percent": 0.77
+  },
+  {
+   "token": "and",
+   "percent": 0.73
+  },
+  {
+   "token": "star",
+   "percent": 0.72
+  },
+  {
+   "token": "book",
+   "percent": 0.53
+  },
+  {
+   "token": "student",
+   "percent": 0.52
+  },
+  {
+   "token": "player",
+   "percent": 0.51
+  },
+  {
+   "token": ".",
+   "percent": 0.5
+  },
+  {
+   "token": "world",
+   "percent": 0.48
+  },
+  {
+   "token": "object",
+   "percent": 0.46
+  },
+  {
+   "token": "one",
+   "percent": 0.46
+  }
+ ]
+}
