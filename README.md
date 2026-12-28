@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/hands-narrow.svg">
-  <img src="assets/hands.svg" width="100%" alt="The oldest question, asked of the newest mind. A red ochre handprint beside a hand made of the words a language model guessed for the end of that sentence.">
+  <source media="(max-width: 600px)" srcset="assets/mind-narrow.svg">
+  <img src="assets/mind.svg" width="100%" alt="The oldest question, asked of the newest mind. A red ochre handprint beside a hand made of the words a language model guessed for the end of that sentence.">
 </picture>
 
 # Muhammed Bulat
