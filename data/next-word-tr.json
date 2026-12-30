@@ -1,0 +1,89 @@
+{
+ "prompt": "En eski soru, en yeni",
+ "model": "Bilge-9B, 4-bit (Q4_K_M), run locally with Ollama",
+ "date": "2026-12-30",
+ "note": "Top 20 next-token candidates in percent. 'zihne' is not among them. 'sor' is a word piece; it is shown as the word the model completed it to.",
+ "candidates": [
+  {
+   "token": "soru",
+   "percent": 52.68
+  },
+  {
+   "token": "cevap",
+   "percent": 7.2
+  },
+  {
+   "token": "sorudan",
+   "percent": 3.74
+  },
+  {
+   "token": "soruya",
+   "percent": 2.39
+  },
+  {
+   "token": "ve",
+   "percent": 1.85
+  },
+  {
+   "token": "soruyla",
+   "percent": 1.72
+  },
+  {
+   "token": "soruyu",
+   "percent": 1.56
+  },
+  {
+   "token": "olan",
+   "percent": 1.39
+  },
+  {
+   "token": "olandan",
+   "percent": 1.04
+  },
+  {
+   "token": "sorular",
+   "percent": 0.99
+  },
+  {
+   "token": "sorunun",
+   "percent": 0.95
+  },
+  {
+   "token": "yanıt",
+   "percent": 0.72
+  },
+  {
+   "token": "Soru",
+   "percent": 0.72
+  },
+  {
+   "token": "cevabı",
+   "percent": 0.66
+  },
+  {
+   "token": "olanı",
+   "percent": 0.63
+  },
+  {
+   "token": "bir",
+   "percent": 0.53
+  },
+  {
+   "token": "sor",
+   "percent": 0.52,
+   "completed_as": "sorudur"
+  },
+  {
+   "token": ",",
+   "percent": 0.51
+  },
+  {
+   "token": "sorulardan",
+   "percent": 0.5
+  },
+  {
+   "token": "olanla",
+   "percent": 0.4
+  }
+ ]
+}
