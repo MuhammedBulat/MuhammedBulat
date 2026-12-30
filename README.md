@@ -1,6 +1,6 @@
 <details name="lang">
 <summary><picture><img src="assets/lang-tr.svg" height="34" align="absmiddle" alt="TR Türkçe"></picture></summary>
-
+<p></p>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/MuhammedBulat"><img src="assets/lang-en.svg" height="34" align="absmiddle" alt="Switch to English"></a></p>
 
 <picture>
